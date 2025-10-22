@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Média Escolar</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Média Anual</h1>
+        <p>Informe as duas notas de cada um dos 4 bimestres.</p>
+
+        <form id="form-notas">
+            <fieldset>
+                <legend>1º Bimestre</legend>
+                <input type="number" id="b1n1" min="0" max="10" step="0.1" placeholder="Nota 1 (0-10)" required>
+                <input type="number" id="b1n2" min="0" max="10" step="0.1" placeholder="Nota 2 (0-10)" required>
+                <p id="mediaB1" class="media-bimestre"></p>
+            </fieldset>
+
+            <fieldset>
+                <legend>2º Bimestre</legend>
+                <input type="number" id="b2n1" min="0" max="10" step="0.1" placeholder="Nota 1 (0-10)" required>
+                <input type="number" id="b2n2" min="0" max="10" step="0.1" placeholder="Nota 2 (0-10)" required>
+                <p id="mediaB2" class="media-bimestre"></p>
+            </fieldset>
+
+            <fieldset>
+                <legend>3º Bimestre</legend>
+                <input type="number" id="b3n1" min="0" max="10" step="0.1" placeholder="Nota 1 (0-10)" required>
+                <input type="number" id="b3n2" min="0" max="10" step="0.1" placeholder="Nota 2 (0-10)" required>
+                <p id="mediaB3" class="media-bimestre"></p>
+            </fieldset>
+
+            <fieldset>
+                <legend>4º Bimestre</legend>
+                <input type="number" id="b4n1" min="0" max="10" step="0.1" placeholder="Nota 1 (0-10)" required>
+                <input type="number" id="b4n2" min="0" max="10" step="0.1" placeholder="Nota 2 (0-10)" required>
+                <p id="mediaB4" class="media-bimestre"></p>
+            </fieldset>
+
+            <button type="submit">Calcular Média Anual</button>
+        </form>
+
+        <div id="resultado-anual" class="resultado">
+            </div>
+    </div>
+
+    <script src="main.js"></script> </body>
+</html>
